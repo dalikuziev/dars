@@ -1,4 +1,4 @@
 class Uy():
-    pass
+    print(123)
 
 
